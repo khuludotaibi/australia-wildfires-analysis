@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 370" font-family="Arial,sans-serif" font-size="13" fill="#1f2937">
+<rect width="800" height="370" fill="#fff"/>
+<text x="15" y="26" font-size="17" font-weight="bold">Fire season by region: average area per month (km²)</text>
+<text x="175" y="55" text-anchor="middle">Jan</text>
+<text x="226" y="55" text-anchor="middle">Feb</text>
+<text x="277" y="55" text-anchor="middle">Mar</text>
+<text x="328" y="55" text-anchor="middle">Apr</text>
+<text x="379" y="55" text-anchor="middle">May</text>
+<text x="430" y="55" text-anchor="middle">Jun</text>
+<text x="481" y="55" text-anchor="middle">Jul</text>
+<text x="532" y="55" text-anchor="middle">Aug</text>
+<text x="583" y="55" text-anchor="middle">Sep</text>
+<text x="634" y="55" text-anchor="middle">Oct</text>
+<text x="685" y="55" text-anchor="middle">Nov</text>
+<text x="736" y="55" text-anchor="middle">Dec</text>
+<text x="140" y="88" text-anchor="end">Northern Territory</text>
+<rect x="150" y="65" width="49" height="36" fill="#fee4d1"/><text x="175" y="87" text-anchor="middle" font-size="11" fill="#1f2937">1,600</text>
+<rect x="201" y="65" width="49" height="36" fill="#ffefe1"/><text x="226" y="87" text-anchor="middle" font-size="11" fill="#1f2937">645</text>
+<rect x="252" y="65" width="49" height="36" fill="#fff0e3"/><text x="277" y="87" text-anchor="middle" font-size="11" fill="#1f2937">550</text>
+<rect x="303" y="65" width="49" height="36" fill="#fed1b7"/><text x="328" y="87" text-anchor="middle" font-size="11" fill="#1f2937">3,188</text>
+<rect x="354" y="65" width="49" height="36" fill="#fda980"/><text x="379" y="87" text-anchor="middle" font-size="11" fill="#1f2937">6,494</text>
+<rect x="405" y="65" width="49" height="36" fill="#fdaf88"/><text x="430" y="87" text-anchor="middle" font-size="11" fill="#1f2937">6,041</text>
+<rect x="456" y="65" width="49" height="36" fill="#fda67c"/><text x="481" y="87" text-anchor="middle" font-size="11" fill="#1f2937">6,716</text>
+<rect x="507" y="65" width="49" height="36" fill="#ed784c"/><text x="532" y="87" text-anchor="middle" font-size="11" fill="#1f2937">10,159</text>
+<rect x="558" y="65" width="49" height="36" fill="#990000"/><text x="583" y="87" text-anchor="middle" font-size="11" fill="#fff">17,682</text>
+<rect x="609" y="65" width="49" height="36" fill="#ae1f13"/><text x="634" y="87" text-anchor="middle" font-size="11" fill="#fff">15,762</text>
+<rect x="660" y="65" width="49" height="36" fill="#f38051"/><text x="685" y="87" text-anchor="middle" font-size="11" fill="#1f2937">9,640</text>
+<rect x="711" y="65" width="49" height="36" fill="#fec5a7"/><text x="736" y="87" text-anchor="middle" font-size="11" fill="#1f2937">4,144</text>
+<text x="140" y="126" text-anchor="end">Western Australia</text>
+<rect x="150" y="103" width="49" height="36" fill="#fdbf9f"/><text x="175" y="125" text-anchor="middle" font-size="11" fill="#1f2937">4,927</text>
+<rect x="201" y="103" width="49" height="36" fill="#fed3ba"/><text x="226" y="125" text-anchor="middle" font-size="11" fill="#1f2937">3,180</text>
+<rect x="252" y="103" width="49" height="36" fill="#feddc9"/><text x="277" y="125" text-anchor="middle" font-size="11" fill="#1f2937">2,254</text>
+<rect x="303" y="103" width="49" height="36" fill="#fdba97"/><text x="328" y="125" text-anchor="middle" font-size="11" fill="#1f2937">5,418</text>
+<rect x="354" y="103" width="49" height="36" fill="#fdbc9a"/><text x="379" y="125" text-anchor="middle" font-size="11" fill="#1f2937">5,233</text>
+<rect x="405" y="103" width="49" height="36" fill="#fedec9"/><text x="430" y="125" text-anchor="middle" font-size="11" fill="#1f2937">2,233</text>
+<rect x="456" y="103" width="49" height="36" fill="#fee2cf"/><text x="481" y="125" text-anchor="middle" font-size="11" fill="#1f2937">1,827</text>
+<rect x="507" y="103" width="49" height="36" fill="#fec4a5"/><text x="532" y="125" text-anchor="middle" font-size="11" fill="#1f2937">4,538</text>
+<rect x="558" y="103" width="49" height="36" fill="#fb8b58"/><text x="583" y="125" text-anchor="middle" font-size="11" fill="#1f2937">9,464</text>
+<rect x="609" y="103" width="49" height="36" fill="#990000"/><text x="634" y="125" text-anchor="middle" font-size="11" fill="#fff">18,695</text>
+<rect x="660" y="103" width="49" height="36" fill="#a10b07"/><text x="685" y="125" text-anchor="middle" font-size="11" fill="#fff">17,945</text>
+<rect x="711" y="103" width="49" height="36" fill="#fc9e70"/><text x="736" y="125" text-anchor="middle" font-size="11" fill="#1f2937">7,865</text>
+<text x="140" y="164" text-anchor="end">Queensland</text>
+<rect x="150" y="141" width="49" height="36" fill="#fecaad"/><text x="175" y="163" text-anchor="middle" font-size="11" fill="#1f2937">2,856</text>
+<rect x="201" y="141" width="49" height="36" fill="#fee4d2"/><text x="226" y="163" text-anchor="middle" font-size="11" fill="#1f2937">1,188</text>
+<rect x="252" y="141" width="49" height="36" fill="#ffeee0"/><text x="277" y="163" text-anchor="middle" font-size="11" fill="#1f2937">566</text>
+<rect x="303" y="141" width="49" height="36" fill="#ffeee0"/><text x="328" y="163" text-anchor="middle" font-size="11" fill="#1f2937">545</text>
+<rect x="354" y="141" width="49" height="36" fill="#ffebdc"/><text x="379" y="163" text-anchor="middle" font-size="11" fill="#1f2937">736</text>
+<rect x="405" y="141" width="49" height="36" fill="#ffe7d6"/><text x="430" y="163" text-anchor="middle" font-size="11" fill="#1f2937">993</text>
+<rect x="456" y="141" width="49" height="36" fill="#fedbc5"/><text x="481" y="163" text-anchor="middle" font-size="11" fill="#1f2937">1,746</text>
+<rect x="507" y="141" width="49" height="36" fill="#fec6a8"/><text x="532" y="163" text-anchor="middle" font-size="11" fill="#1f2937">3,096</text>
+<rect x="558" y="141" width="49" height="36" fill="#fc9260"/><text x="583" y="163" text-anchor="middle" font-size="11" fill="#1f2937">6,324</text>
+<rect x="609" y="141" width="49" height="36" fill="#c74129"/><text x="634" y="163" text-anchor="middle" font-size="11" fill="#fff">10,247</text>
+<rect x="660" y="141" width="49" height="36" fill="#990000"/><text x="685" y="163" text-anchor="middle" font-size="11" fill="#fff">13,323</text>
+<rect x="711" y="141" width="49" height="36" fill="#de623e"/><text x="736" y="163" text-anchor="middle" font-size="11" fill="#fff">8,675</text>
+<text x="140" y="202" text-anchor="end">South Australia</text>
+<rect x="150" y="179" width="49" height="36" fill="#a9170f"/><text x="175" y="201" text-anchor="middle" font-size="11" fill="#fff">698</text>
+<rect x="201" y="179" width="49" height="36" fill="#fdae86"/><text x="226" y="201" text-anchor="middle" font-size="11" fill="#1f2937">263</text>
+<rect x="252" y="179" width="49" height="36" fill="#fdb48f"/><text x="277" y="201" text-anchor="middle" font-size="11" fill="#1f2937">242</text>
+<rect x="303" y="179" width="49" height="36" fill="#d75837"/><text x="328" y="201" text-anchor="middle" font-size="11" fill="#fff">524</text>
+<rect x="354" y="179" width="49" height="36" fill="#fdba97"/><text x="379" y="201" text-anchor="middle" font-size="11" fill="#1f2937">220</text>
+<rect x="405" y="179" width="49" height="36" fill="#ffecdd"/><text x="430" y="201" text-anchor="middle" font-size="11" fill="#1f2937">38</text>
+<rect x="456" y="179" width="49" height="36" fill="#fff2e5"/><text x="481" y="201" text-anchor="middle" font-size="11" fill="#1f2937">19</text>
+<rect x="507" y="179" width="49" height="36" fill="#feceb3"/><text x="532" y="201" text-anchor="middle" font-size="11" fill="#1f2937">148</text>
+<rect x="558" y="179" width="49" height="36" fill="#de633e"/><text x="583" y="201" text-anchor="middle" font-size="11" fill="#fff">495</text>
+<rect x="609" y="179" width="49" height="36" fill="#990000"/><text x="634" y="201" text-anchor="middle" font-size="11" fill="#fff">761</text>
+<rect x="660" y="179" width="49" height="36" fill="#ba2f1e"/><text x="685" y="201" text-anchor="middle" font-size="11" fill="#fff">633</text>
+<rect x="711" y="179" width="49" height="36" fill="#a6130c"/><text x="736" y="201" text-anchor="middle" font-size="11" fill="#fff">710</text>
+<text x="140" y="240" text-anchor="end">New South Wales</text>
+<rect x="150" y="217" width="49" height="36" fill="#fc8f5c"/><text x="175" y="239" text-anchor="middle" font-size="11" fill="#1f2937">1,415</text>
+<rect x="201" y="217" width="49" height="36" fill="#fec8ab"/><text x="226" y="239" text-anchor="middle" font-size="11" fill="#1f2937">639</text>
+<rect x="252" y="217" width="49" height="36" fill="#fdab83"/><text x="277" y="239" text-anchor="middle" font-size="11" fill="#1f2937">1,034</text>
+<rect x="303" y="217" width="49" height="36" fill="#e46b44"/><text x="328" y="239" text-anchor="middle" font-size="11" fill="#fff">1,788</text>
+<rect x="354" y="217" width="49" height="36" fill="#fc9e70"/><text x="379" y="239" text-anchor="middle" font-size="11" fill="#1f2937">1,215</text>
+<rect x="405" y="217" width="49" height="36" fill="#fee2cf"/><text x="430" y="239" text-anchor="middle" font-size="11" fill="#1f2937">289</text>
+<rect x="456" y="217" width="49" height="36" fill="#ffe6d5"/><text x="481" y="239" text-anchor="middle" font-size="11" fill="#1f2937">229</text>
+<rect x="507" y="217" width="49" height="36" fill="#fed2b9"/><text x="532" y="239" text-anchor="middle" font-size="11" fill="#1f2937">499</text>
+<rect x="558" y="217" width="49" height="36" fill="#fec5a7"/><text x="583" y="239" text-anchor="middle" font-size="11" fill="#1f2937">679</text>
+<rect x="609" y="217" width="49" height="36" fill="#fec9ac"/><text x="634" y="239" text-anchor="middle" font-size="11" fill="#1f2937">630</text>
+<rect x="660" y="217" width="49" height="36" fill="#c53f28"/><text x="685" y="239" text-anchor="middle" font-size="11" fill="#fff">2,243</text>
+<rect x="711" y="217" width="49" height="36" fill="#990000"/><text x="736" y="239" text-anchor="middle" font-size="11" fill="#fff">2,884</text>
+<text x="140" y="278" text-anchor="end">Victoria</text>
+<rect x="150" y="255" width="49" height="36" fill="#990000"/><text x="175" y="277" text-anchor="middle" font-size="11" fill="#fff">1,471</text>
+<rect x="201" y="255" width="49" height="36" fill="#fdaa82"/><text x="226" y="277" text-anchor="middle" font-size="11" fill="#1f2937">531</text>
+<rect x="252" y="255" width="49" height="36" fill="#ea7449"/><text x="277" y="277" text-anchor="middle" font-size="11" fill="#1f2937">868</text>
+<rect x="303" y="255" width="49" height="36" fill="#9d0604"/><text x="328" y="277" text-anchor="middle" font-size="11" fill="#fff">1,440</text>
+<rect x="354" y="255" width="49" height="36" fill="#fdb996"/><text x="379" y="277" text-anchor="middle" font-size="11" fill="#1f2937">430</text>
+<rect x="405" y="255" width="49" height="36" fill="#fff1e4"/><text x="430" y="277" text-anchor="middle" font-size="11" fill="#1f2937">40</text>
+<rect x="456" y="255" width="49" height="36" fill="#fff5e9"/><text x="481" y="277" text-anchor="middle" font-size="11" fill="#1f2937">13</text>
+<rect x="507" y="255" width="49" height="36" fill="#fff4e8"/><text x="532" y="277" text-anchor="middle" font-size="11" fill="#1f2937">18</text>
+<rect x="558" y="255" width="49" height="36" fill="#ffeee0"/><text x="583" y="277" text-anchor="middle" font-size="11" fill="#1f2937">62</text>
+<rect x="609" y="255" width="49" height="36" fill="#ffebdb"/><text x="634" y="277" text-anchor="middle" font-size="11" fill="#1f2937">85</text>
+<rect x="660" y="255" width="49" height="36" fill="#ffe7d6"/><text x="685" y="277" text-anchor="middle" font-size="11" fill="#1f2937">108</text>
+<rect x="711" y="255" width="49" height="36" fill="#b22417"/><text x="736" y="277" text-anchor="middle" font-size="11" fill="#fff">1,282</text>
+<text x="140" y="316" text-anchor="end">Tasmania</text>
+<rect x="150" y="293" width="49" height="36" fill="#990000"/><text x="175" y="315" text-anchor="middle" font-size="11" fill="#fff">386</text>
+<rect x="201" y="293" width="49" height="36" fill="#fdbd9c"/><text x="226" y="315" text-anchor="middle" font-size="11" fill="#1f2937">105</text>
+<rect x="252" y="293" width="49" height="36" fill="#fc9969"/><text x="277" y="315" text-anchor="middle" font-size="11" fill="#1f2937">172</text>
+<rect x="303" y="293" width="49" height="36" fill="#d65737"/><text x="328" y="315" text-anchor="middle" font-size="11" fill="#fff">267</text>
+<rect x="354" y="293" width="49" height="36" fill="#fec3a4"/><text x="379" y="315" text-anchor="middle" font-size="11" fill="#1f2937">94</text>
+<rect x="405" y="293" width="49" height="36" fill="#fee4d2"/><text x="430" y="315" text-anchor="middle" font-size="11" fill="#1f2937">34</text>
+<rect x="456" y="293" width="49" height="36" fill="#fff5e9"/><text x="481" y="315" text-anchor="middle" font-size="11" fill="#1f2937">4</text>
+<rect x="507" y="293" width="49" height="36" fill="#fff1e4"/><text x="532" y="315" text-anchor="middle" font-size="11" fill="#1f2937">11</text>
+<rect x="558" y="293" width="49" height="36" fill="#ffebdb"/><text x="583" y="315" text-anchor="middle" font-size="11" fill="#1f2937">22</text>
+<rect x="609" y="293" width="49" height="36" fill="#feccb0"/><text x="634" y="315" text-anchor="middle" font-size="11" fill="#1f2937">79</text>
+<rect x="660" y="293" width="49" height="36" fill="#fedcc7"/><text x="685" y="315" text-anchor="middle" font-size="11" fill="#1f2937">49</text>
+<rect x="711" y="293" width="49" height="36" fill="#fdae87"/><text x="736" y="315" text-anchor="middle" font-size="11" fill="#1f2937">133</text>
+<text x="150" y="352" font-size="12">Darker means closer to that region's own peak month. Regions run roughly from north to south.</text></svg>
