@@ -1,0 +1,7 @@
+dash
+folium
+matplotlib
+pandas
+plotly
+scipy
+seaborn
