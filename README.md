@@ -46,6 +46,10 @@ Fires with higher radiative power also tend to be detected with more confidence 
 
 Choose a region and a year to see the total area, the peak month, and monthly charts of fire area and detected fire pixels.
 
+![Preview of the dashboard showing New South Wales in 2019](figures/dashboard_preview.svg)
+
+*Preview of the dashboard for New South Wales in 2019.*
+
 ## Run it yourself
 
 1. Install the packages: `pip install -r requirements.txt`
