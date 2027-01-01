@@ -2,6 +2,8 @@
 
 An analysis of satellite fire data for Australia's seven regions from 2005 to 2020, with an interactive dashboard to explore any region and year.
 
+> **Course project** for *Data Visualization with Python: Hands-On Projects*, part of the **IBM Data Analyst Professional Certificate**. I extended the original assignment with statistical tests and my own questions.
+
 **Main findings**
 
 - **Where:** Western Australia and the Northern Territory each account for about 34% of the total fire area. Adding Queensland brings the share to 89%.
@@ -69,5 +71,3 @@ Choose a region and a year to see the total area, the peak month, and monthly ch
 **Khulud Alotaibi**, Statistics student at King Saud University
 
 [LinkedIn](https://www.linkedin.com/in/khulud-alotaibi-8a75b0350)
-
-*Inspired by a practice assignment in IBM's Data Visualization with Python course, with my own questions, statistical tests, and dashboard.*
