@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" font-family="Arial,sans-serif" font-size="13" fill="#1f2937">
+<rect width="800" height="430" fill="#fff"/>
+<text x="15" y="26" font-size="17" font-weight="bold">Estimated fire area by year (thousand km²)</text>
+<path d="M55 350H785" stroke="#e5e7eb"/><text x="47" y="354" text-anchor="end">0</text>
+<path d="M55 292H785" stroke="#e5e7eb"/><text x="47" y="296" text-anchor="end">100</text>
+<path d="M55 234H785" stroke="#e5e7eb"/><text x="47" y="238" text-anchor="end">200</text>
+<path d="M55 176H785" stroke="#e5e7eb"/><text x="47" y="180" text-anchor="end">300</text>
+<path d="M55 118H785" stroke="#e5e7eb"/><text x="47" y="122" text-anchor="end">400</text>
+<path d="M55 60H785" stroke="#e5e7eb"/><text x="47" y="64" text-anchor="end">500</text>
+<rect x="65" y="345" width="34" height="5" fill="#b91c1c"/>
+<rect x="65" y="320" width="34" height="25" fill="#f59e0b"/>
+<rect x="65" y="290" width="34" height="30" fill="#0e7490"/>
+<rect x="65" y="261" width="34" height="29" fill="#7dd3fc"/>
+<rect x="65" y="256" width="34" height="5" fill="#9ca3af"/>
+<text x="82" y="370" text-anchor="middle">2005</text>
+<rect x="113" y="342" width="34" height="8" fill="#b91c1c"/>
+<rect x="113" y="286" width="34" height="56" fill="#f59e0b"/>
+<rect x="113" y="222" width="34" height="64" fill="#0e7490"/>
+<rect x="113" y="190" width="34" height="32" fill="#7dd3fc"/>
+<rect x="113" y="177" width="34" height="13" fill="#9ca3af"/>
+<text x="130" y="370" text-anchor="middle">2006</text>
+<rect x="161" y="347" width="34" height="3" fill="#b91c1c"/>
+<rect x="161" y="279" width="34" height="68" fill="#f59e0b"/>
+<rect x="161" y="231" width="34" height="48" fill="#0e7490"/>
+<rect x="161" y="210" width="34" height="21" fill="#7dd3fc"/>
+<rect x="161" y="202" width="34" height="8" fill="#9ca3af"/>
+<text x="178" y="370" text-anchor="middle">2007</text>
+<rect x="209" y="348" width="34" height="2" fill="#b91c1c"/>
+<rect x="209" y="320" width="34" height="28" fill="#f59e0b"/>
+<rect x="209" y="287" width="34" height="33" fill="#0e7490"/>
+<rect x="209" y="263" width="34" height="24" fill="#7dd3fc"/>
+<rect x="209" y="261" width="34" height="2" fill="#9ca3af"/>
+<text x="226" y="370" text-anchor="middle">2008</text>
+<rect x="257" y="346" width="34" height="4" fill="#b91c1c"/>
+<rect x="257" y="304" width="34" height="42" fill="#f59e0b"/>
+<rect x="257" y="268" width="34" height="36" fill="#0e7490"/>
+<rect x="257" y="223" width="34" height="45" fill="#7dd3fc"/>
+<rect x="257" y="218" width="34" height="5" fill="#9ca3af"/>
+<text x="274" y="370" text-anchor="middle">2009</text>
+<rect x="305" y="348" width="34" height="2" fill="#b91c1c"/>
+<rect x="305" y="329" width="34" height="19" fill="#f59e0b"/>
+<rect x="305" y="311" width="34" height="18" fill="#0e7490"/>
+<rect x="305" y="300" width="34" height="11" fill="#7dd3fc"/>
+<rect x="305" y="297" width="34" height="3" fill="#9ca3af"/>
+<text x="322" y="370" text-anchor="middle">2010</text>
+<rect x="353" y="343" width="34" height="7" fill="#b91c1c"/>
+<rect x="353" y="207" width="34" height="136" fill="#f59e0b"/>
+<rect x="353" y="162" width="34" height="45" fill="#0e7490"/>
+<rect x="353" y="103" width="34" height="59" fill="#7dd3fc"/>
+<rect x="353" y="92" width="34" height="11" fill="#9ca3af"/>
+<text x="370" y="370" text-anchor="middle">2011</text>
+<rect x="401" y="346" width="34" height="4" fill="#b91c1c"/>
+<rect x="401" y="265" width="34" height="81" fill="#f59e0b"/>
+<rect x="401" y="147" width="34" height="118" fill="#0e7490"/>
+<rect x="401" y="85" width="34" height="62" fill="#7dd3fc"/>
+<rect x="401" y="72" width="34" height="13" fill="#9ca3af"/>
+<text x="418" y="370" text-anchor="middle">2012</text>
+<rect x="449" y="344" width="34" height="6" fill="#b91c1c"/>
+<rect x="449" y="319" width="34" height="25" fill="#f59e0b"/>
+<rect x="449" y="287" width="34" height="32" fill="#0e7490"/>
+<rect x="449" y="261" width="34" height="26" fill="#7dd3fc"/>
+<rect x="449" y="254" width="34" height="7" fill="#9ca3af"/>
+<text x="466" y="370" text-anchor="middle">2013</text>
+<rect x="497" y="345" width="34" height="5" fill="#b91c1c"/>
+<rect x="497" y="294" width="34" height="51" fill="#f59e0b"/>
+<rect x="497" y="244" width="34" height="50" fill="#0e7490"/>
+<rect x="497" y="219" width="34" height="25" fill="#7dd3fc"/>
+<rect x="497" y="211" width="34" height="8" fill="#9ca3af"/>
+<text x="514" y="370" text-anchor="middle">2014</text>
+<rect x="545" y="346" width="34" height="4" fill="#b91c1c"/>
+<rect x="545" y="288" width="34" height="58" fill="#f59e0b"/>
+<rect x="545" y="245" width="34" height="43" fill="#0e7490"/>
+<rect x="545" y="228" width="34" height="17" fill="#7dd3fc"/>
+<rect x="545" y="224" width="34" height="4" fill="#9ca3af"/>
+<text x="562" y="370" text-anchor="middle">2015</text>
+<rect x="593" y="344" width="34" height="6" fill="#b91c1c"/>
+<rect x="593" y="323" width="34" height="21" fill="#f59e0b"/>
+<rect x="593" y="298" width="34" height="25" fill="#0e7490"/>
+<rect x="593" y="277" width="34" height="21" fill="#7dd3fc"/>
+<rect x="593" y="274" width="34" height="3" fill="#9ca3af"/>
+<text x="610" y="370" text-anchor="middle">2016</text>
+<rect x="641" y="343" width="34" height="7" fill="#b91c1c"/>
+<rect x="641" y="290" width="34" height="53" fill="#f59e0b"/>
+<rect x="641" y="219" width="34" height="71" fill="#0e7490"/>
+<rect x="641" y="200" width="34" height="19" fill="#7dd3fc"/>
+<rect x="641" y="195" width="34" height="5" fill="#9ca3af"/>
+<text x="658" y="370" text-anchor="middle">2017</text>
+<rect x="689" y="343" width="34" height="7" fill="#b91c1c"/>
+<rect x="689" y="296" width="34" height="47" fill="#f59e0b"/>
+<rect x="689" y="218" width="34" height="78" fill="#0e7490"/>
+<rect x="689" y="188" width="34" height="30" fill="#7dd3fc"/>
+<rect x="689" y="183" width="34" height="5" fill="#9ca3af"/>
+<text x="706" y="370" text-anchor="middle">2018</text>
+<rect x="737" y="306" width="34" height="44" fill="#b91c1c"/>
+<rect x="737" y="270" width="34" height="36" fill="#f59e0b"/>
+<rect x="737" y="215" width="34" height="55" fill="#0e7490"/>
+<rect x="737" y="190" width="34" height="25" fill="#7dd3fc"/>
+<rect x="737" y="177" width="34" height="13" fill="#9ca3af"/>
+<text x="754" y="370" text-anchor="middle">2019</text>
+<rect x="20" y="394" width="13" height="13" fill="#b91c1c"/><text x="38" y="405">New South Wales</text>
+<rect x="150" y="394" width="13" height="13" fill="#f59e0b"/><text x="168" y="405">Northern Territory</text>
+<rect x="290" y="394" width="13" height="13" fill="#0e7490"/><text x="308" y="405">Western Australia</text>
+<rect x="425" y="394" width="13" height="13" fill="#7dd3fc"/><text x="443" y="405">Queensland</text>
+<rect x="525" y="394" width="13" height="13" fill="#9ca3af"/><text x="543" y="405">Victoria, South Australia, Tasmania</text>
+</svg>
