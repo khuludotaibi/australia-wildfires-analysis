@@ -27,7 +27,7 @@ The peak moves with geography. It comes in September in the Northern Territory, 
 
 ![Stacked bar chart of fire area by year and region](figures/area_by_year.svg)
 
-2011 and 2012 were the largest years, driven by the Northern Territory and Western Australia. 2019 was not the largest nationally, but it was unusual because of where the fires were: New South Wales, the most populated state, made up 25% of the total instead of its usual 4%.
+2011 and 2012 were the largest years, driven by the Northern Territory and Western Australia. 2019 was not the largest nationally, but it was unusual because of where the fires were: New South Wales, the most populated state, made up 25% of the total instead of about 3.5% in the other years.
 
 ## Do the regions really differ?
 
