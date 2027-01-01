@@ -2,6 +2,8 @@
 
 An analysis of satellite fire data for Australia's seven regions from 2005 to 2020, with an interactive dashboard to explore any region and year.
 
+### [Open the live dashboard](https://khuludotaibi.github.io/australia-wildfires-analysis/)
+
 > **Course project** for *Data Visualization with Python: Hands-On Projects*, part of the **IBM Data Analyst Professional Certificate**. I extended the original assignment with statistical tests and my own questions.
 
 **Main findings**
@@ -48,9 +50,11 @@ Fires with higher radiative power also tend to be detected with more confidence 
 
 Choose a region and a year to see the total area, the peak month, and monthly charts of fire area and detected fire pixels.
 
-![Preview of the dashboard showing New South Wales in 2019](figures/dashboard_preview.svg)
+[![Preview of the dashboard showing New South Wales in 2019](figures/dashboard_preview.svg)](https://khuludotaibi.github.io/australia-wildfires-analysis/)
 
-*Preview of the dashboard for New South Wales in 2019.*
+*Preview for New South Wales in 2019. [Open the live version](https://khuludotaibi.github.io/australia-wildfires-analysis/).*
+
+There are two versions: a web page (`index.html`) that runs in any browser, and the original Python app (`app.py`) built with Dash.
 
 ## Run it yourself
 
