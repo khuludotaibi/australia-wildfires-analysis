@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" font-family="Arial,sans-serif" font-size="12" fill="#1f2937">
+<rect x=".5" y=".5" width="799" height="689" fill="#fff" stroke="#d1d5db"/>
+<text x="20" y="38" font-size="22" font-weight="bold">Australian Wildfires Dashboard</text>
+<text x="20" y="68">Region</text>
+<circle cx="26" cy="86" r="5" fill="#fff" stroke="#7c3aed"/><circle cx="26" cy="86" r="3" fill="#7c3aed"/><text x="36" y="90">New South Wales</text>
+<circle cx="148.5" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="158.5" y="90">Northern Territory</text>
+<circle cx="289.9" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="299.9" y="90">Queensland</text>
+<circle cx="380.9" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="390.9" y="90">South Australia</text>
+<circle cx="503.4" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="513.4" y="90">Tasmania</text>
+<circle cx="581.8" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="591.8" y="90">Victoria</text>
+<circle cx="660.1999999999999" cy="86" r="5" fill="#fff" stroke="#6b7280"/><text x="670.1999999999999" y="90">Western Australia</text>
+<text x="20" y="118">Year</text><rect x="20" y="125" width="140" height="26" rx="3" fill="#fff" stroke="#9ca3af"/><text x="30" y="142">2019</text><path d="M140 135l5 5 5-5" fill="none" stroke="#374151"/>
+<text x="20" y="182" font-size="15" font-weight="bold">New South Wales, 2019: 75,486 km² in total, peak month Dec</text>
+<text x="60" y="215" font-size="14">Fire area by month</text><rect x="60" y="227" width="700" height="188" fill="#e5ecf6"/>
+<path d="M60 415H760" stroke="#fff"/><text x="54" y="419" text-anchor="end">0</text>
+<path d="M60 369H760" stroke="#fff"/><text x="54" y="373" text-anchor="end">10k</text>
+<path d="M60 323H760" stroke="#fff"/><text x="54" y="327" text-anchor="end">20k</text>
+<path d="M60 277H760" stroke="#fff"/><text x="54" y="281" text-anchor="end">30k</text>
+<text x="90" y="432" text-anchor="middle">Jan</text>
+<text x="148" y="432" text-anchor="middle">Feb</text>
+<text x="206" y="432" text-anchor="middle">Mar</text>
+<text x="264" y="432" text-anchor="middle">Apr</text>
+<text x="322" y="432" text-anchor="middle">May</text>
+<text x="380" y="432" text-anchor="middle">Jun</text>
+<text x="438" y="432" text-anchor="middle">Jul</text>
+<text x="496" y="432" text-anchor="middle">Aug</text>
+<text x="554" y="432" text-anchor="middle">Sep</text>
+<text x="612" y="432" text-anchor="middle">Oct</text>
+<text x="670" y="432" text-anchor="middle">Nov</text>
+<text x="728" y="432" text-anchor="middle">Dec</text>
+<text x="18" y="321" text-anchor="middle" transform="rotate(-90 18 321)">km²</text>
+<rect x="67" y="412" width="46" height="3" fill="#b22222"/>
+<rect x="125" y="409" width="46" height="6" fill="#b22222"/>
+<rect x="183" y="412" width="46" height="3" fill="#b22222"/>
+<rect x="241" y="411" width="46" height="4" fill="#b22222"/>
+<rect x="299" y="412" width="46" height="3" fill="#b22222"/>
+<rect x="357" y="413" width="46" height="2" fill="#b22222"/>
+<rect x="415" y="413" width="46" height="2" fill="#b22222"/>
+<rect x="473" y="411" width="46" height="4" fill="#b22222"/>
+<rect x="531" y="399" width="46" height="16" fill="#b22222"/>
+<rect x="589" y="402" width="46" height="13" fill="#b22222"/>
+<rect x="647" y="294" width="46" height="121" fill="#b22222"/>
+<rect x="705" y="244" width="46" height="171" fill="#b22222"/>
+<text x="60" y="460" font-size="14">Fire pixels detected by satellite, by month</text><rect x="60" y="472" width="700" height="188" fill="#e5ecf6"/>
+<path d="M60 660H760" stroke="#fff"/><text x="54" y="664" text-anchor="end">0</text>
+<path d="M60 622H760" stroke="#fff"/><text x="54" y="626" text-anchor="end">5k</text>
+<path d="M60 583H760" stroke="#fff"/><text x="54" y="587" text-anchor="end">10k</text>
+<path d="M60 545H760" stroke="#fff"/><text x="54" y="549" text-anchor="end">15k</text>
+<path d="M60 507H760" stroke="#fff"/><text x="54" y="511" text-anchor="end">20k</text>
+<text x="90" y="677" text-anchor="middle">Jan</text>
+<text x="148" y="677" text-anchor="middle">Feb</text>
+<text x="206" y="677" text-anchor="middle">Mar</text>
+<text x="264" y="677" text-anchor="middle">Apr</text>
+<text x="322" y="677" text-anchor="middle">May</text>
+<text x="380" y="677" text-anchor="middle">Jun</text>
+<text x="438" y="677" text-anchor="middle">Jul</text>
+<text x="496" y="677" text-anchor="middle">Aug</text>
+<text x="554" y="677" text-anchor="middle">Sep</text>
+<text x="612" y="677" text-anchor="middle">Oct</text>
+<text x="670" y="677" text-anchor="middle">Nov</text>
+<text x="728" y="677" text-anchor="middle">Dec</text>
+<text x="18" y="566" text-anchor="middle" transform="rotate(-90 18 566)">Pixels</text>
+<polyline points="90,657 148,654 206,658 264,656 322,657 380,658 438,658 496,656 554,645 612,647 670,547 728,490" fill="none" stroke="#ff8c00" stroke-width="2"/>
+<circle cx="90" cy="657" r="3.5" fill="#ff8c00"/>
+<circle cx="148" cy="654" r="3.5" fill="#ff8c00"/>
+<circle cx="206" cy="658" r="3.5" fill="#ff8c00"/>
+<circle cx="264" cy="656" r="3.5" fill="#ff8c00"/>
+<circle cx="322" cy="657" r="3.5" fill="#ff8c00"/>
+<circle cx="380" cy="658" r="3.5" fill="#ff8c00"/>
+<circle cx="438" cy="658" r="3.5" fill="#ff8c00"/>
+<circle cx="496" cy="656" r="3.5" fill="#ff8c00"/>
+<circle cx="554" cy="645" r="3.5" fill="#ff8c00"/>
+<circle cx="612" cy="647" r="3.5" fill="#ff8c00"/>
+<circle cx="670" cy="547" r="3.5" fill="#ff8c00"/>
+<circle cx="728" cy="490" r="3.5" fill="#ff8c00"/>
+</svg>
