@@ -2,6 +2,8 @@
 
 An analysis of satellite fire data for Australia's seven regions from 2005 to 2020, with an interactive dashboard to explore any region and year.
 
+[Live dashboard](https://khuludotaibi.github.io/australia-wildfires-analysis/)
+
 > **Course project** for *Data Visualization with Python: Hands-On Projects*, part of the **IBM Data Analyst Professional Certificate**. I extended the original assignment with statistical tests and my own questions.
 
 **Main findings**
